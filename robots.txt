@@ -1,4 +1,5 @@
-# Test site: closed from indexing. Pages carry <meta name="robots" content="noindex, nofollow">.
+# Test site: mostly closed from indexing (noindex meta + X-Robots-Tag in _headers);
+# the 9 hreflang pages are open (see _headers).
 # Crawling is intentionally allowed so search engines can read the noindex tag.
 # On launch: restore the rules below and switch pages to "index, follow".
 #   Disallow: /*?
